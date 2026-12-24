@@ -178,11 +178,3 @@ This project demonstrates the practical application of Python in real-estate dat
 The analysis highlights the importance of property size, location, and construction quality in understanding housing market trends.
 
 Overall, this project strengthened practical skills in Python, Pandas, NumPy, Matplotlib, Seaborn, and Exploratory Data Analysis.
-
-## 👨‍💻 Author
-
-**Manav Gedam**
-
-B.E. – Information Technology
-
-**Project:** House Price Data Analysis & Visualization Dashboard
